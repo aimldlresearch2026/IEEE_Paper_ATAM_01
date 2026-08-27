@@ -1,0 +1,134 @@
+{
+  "slice": "01_rag_risk_synthesizer",
+  "title": "RAG Risk Theme Synthesizer for ATAM",
+  "future_enhancement": "Create a retrieval-augmented ATAM assistant that indexes architecture evidence, prior evaluations, and method papers, then drafts risk themes with citations for human review.",
+  "concepts": [
+    "RAG",
+    "LLM",
+    "evidence-grounded generation"
+  ],
+  "vertical_slice": {
+    "input": "PDF corpus chunks from ATAM/QAW/CBAM/ADD/SAAM/LLM papers",
+    "logic": "TF-IDF style retrieval, evidence ranking, theme synthesis, citation guardrails",
+    "output": "results.json and results.md with candidate risk themes and cited evidence"
+  },
+  "integrity": {
+    "empirical_claim": false,
+    "provenance_type": "paper_derived",
+    "synthetic_data_used": false,
+    "source_data": "PDF-derived corpus chunks in ../_corpus/corpus_chunks.jsonl",
+    "citation_policy": "Every evidence citation must resolve to an extracted paper/page chunk.",
+    "research_use_policy": "Treat outputs as evidence-grounded prototype artifacts. Do not cite generated rankings, scores, simulations, or candidate lists as empirical findings.",
+    "numeric_result_provenance": "Scores are corpus-retrieval or rule-derived prototype values, not empirical measurements."
+  },
+  "evidence": [
+    {
+      "citation": "16_Risk_Themes_Discovered_Through_Architecture_Evaluations_2006.pdf p.34",
+      "score": 59.0,
+      "snippet": "agreement on the absence of a risk theme) and the chance-corrected Kappa statistic. Focusing only on the total agreement for the presence of a risk theme, we found (for the 15 risk themes): avionics (three ATAM evaluations): one risk theme command and control (four ATAM evaluations): zero risk themes embedded information system (two ATAM evaluations): one risk theme embedded controllers (two ATAM evaluations): ..."
+    },
+    {
+      "citation": "16_Risk_Themes_Discovered_Through_Architecture_Evaluations_2006.pdf p.33",
+      "score": 55.0,
+      "snippet": "the X axis shows the number of ATAM evaluations. None of the graphs shows any tendency to bunch toward the right (i.e., the higher number of ATAM evaluations that exhibit common risk themes). From this visualization, we see no evidence that risk theme categories are simi- lar for systems in a particular domain. Figure 5: Visualization of Similarity of ATAM Evaluation Risk Themes We also have a more formal, ..."
+    },
+    {
+      "citation": "16_Risk_Themes_Discovered_Through_Architecture_Evaluations_2006.pdf p.37",
+      "score": 50.5,
+      "snippet": "in our data set, risk themes of omission. An examination of the data reveals that these risk themes are not the result of architectural decisions but instead are the result of having a high level of uncertainty in the requirements. Risk themes associated with the lack of considering unrecognized needs are, by definition, risk themes of omission. Risk themes associated with the allocation of functionality are, by ..."
+    },
+    {
+      "citation": "16_Risk_Themes_Discovered_Through_Architecture_Evaluations_2006.pdf p.19",
+      "score": 45.0,
+      "snippet": "3 Risk Themes Categories As shown in Figure 1, 15 final categoriesthe leaf nodes shownemerged when we applied the Affinity Diagram process to the 99 unique risk themes. Twenty-one risk themes were placed in two categories, and one risk theme was placed in three categories. The categories should be read as risk themes associated with where the ellipsis () is the title of the category. Figure 1: Risk Theme ..."
+    },
+    {
+      "citation": "16_Risk_Themes_Discovered_Through_Architecture_Evaluations_2006.pdf p.18",
+      "score": 43.0,
+      "snippet": "ferred to as BAPO. Since the ATAM uses business strategy as a criterion to identify risks (and hence risk themes), it is not surprising that no risk themes fall into a business strategy group. For our set of 99 risk themes, we completed Steps 1 and 2. We then iterated through Steps 3, 4, and 5 three times to confirm that the groupings were stable and meaningful. Note that what we finally derived is a ..."
+    },
+    {
+      "citation": "16_Risk_Themes_Discovered_Through_Architecture_Evaluations_2006.pdf p.32",
+      "score": 43.0,
+      "snippet": "and (4) embedded control systems. We first discuss how we visually represent the similarities among ATAM evaluations within a domain, and then we discuss a statistical test we applied to the domains. In both cases, the evidence is that there is no similarity among the risk themes of ATAM evaluations in any of the four domains. Consider what it means for two ATAM evaluations to have their risk themes in the same ..."
+    },
+    {
+      "citation": "29_Quality_Attribute_Workshops_QAWs_Third_Edition_2003.pdf p.16",
+      "score": 42.5,
+      "snippet": "is an important consideration when designing a system. However, a negative side effect of functionality driv- ing architectural design is that the essential quality attributes are often overlooked or omitted from the architectural design. When this happens, the architect often makes assumptions regarding which quality attributes are important to the stakeholders. System decomposition decisions can also affect the ..."
+    },
+    {
+      "citation": "18_Impact_of_Army_Architecture_Evaluations_2009.pdf p.45",
+      "score": 42.5,
+      "snippet": "31 | CMU/SEI-2009-SR-007 3. Identification and Management of Architecture Risks Please check whether or not the activity was conducted. Yes No a. Additional risks were subsequently identified as a result of conducting additional ATAM analysis ......................................................................................................... b. The status and disposition of some or all the risks that were ..."
+    },
+    {
+      "citation": "16_Risk_Themes_Discovered_Through_Architecture_Evaluations_2006.pdf p.16",
+      "score": 42.0,
+      "snippet": "the observation that twice as many risk themes are risks of omission as are risks of commission. That is, the risk themes identify decisions or investigations that were nev- er made rather than those that were made and could lead to undesirable consequences. no discernable relationship between the articulated business and mission goals of a sys- tem and the risk themes from an ATAM evaluation of that system no ..."
+    },
+    {
+      "citation": "03_ATAM_Method_for_Architecture_Evaluation_SEI_2000.pdf p.17",
+      "score": 41.5,
+      "snippet": "CMU/SEI-2000-TR-004 5 2 The Underlying Concepts The ATAM focuses on quality attribute requirements. Therefore, it is critical to have precise characterizations for each quality attribute. Quality attribute characterizations answer the fol- lowing questions about each attribute: What are the stimuli to which the architecture must respond? What is the measurable or observable manifestation of the quality attribute ..."
+    },
+    {
+      "citation": "16_Risk_Themes_Discovered_Through_Architecture_Evaluations_2006.pdf p.24",
+      "score": 41.0,
+      "snippet": "failure at an early stage of the project life cycle. Note that the close relation between our categories and Boeings shows that ours have indus- trial relevance and value; the comparison to Charette suggests that risk themes discovered in ATAM evaluations have some diagnostic and predictive value for general project perform- ance. 3.3 Counts for the Risk Theme Categories Next, we present how many ATAM evaluations ..."
+    },
+    {
+      "citation": "16_Risk_Themes_Discovered_Through_Architecture_Evaluations_2006.pdf p.5",
+      "score": 39.5,
+      "snippet": "Table of Contents Acknowledgments .................................................................................................. vii Abstract..................................................................................................................... ix 1 Introduction....................................................................................................... 1 2 Methodology for Developing ..."
+    }
+  ],
+  "results": {
+    "retrieved_chunks": 12,
+    "risk_themes": [
+      {
+        "rank": 1,
+        "risk_theme": "tradeoff and sensitivity discovery",
+        "evidence_score": 94,
+        "research_enhancement": "Use RAG to retrieve tradeoff and sensitivity discovery evidence, ask an LLM to draft the claim, then require cited human approval.",
+        "primary_evidence": "16_Risk_Themes_Discovered_Through_Architecture_Evaluations_2006.pdf p.34"
+      },
+      {
+        "rank": 2,
+        "risk_theme": "stakeholder scenario completeness",
+        "evidence_score": 28,
+        "research_enhancement": "Use RAG to retrieve stakeholder scenario completeness evidence, ask an LLM to draft the claim, then require cited human approval.",
+        "primary_evidence": "16_Risk_Themes_Discovered_Through_Architecture_Evaluations_2006.pdf p.33"
+      },
+      {
+        "rank": 3,
+        "risk_theme": "method integration across lifecycle",
+        "evidence_score": 4,
+        "research_enhancement": "Use RAG to retrieve method integration across lifecycle evidence, ask an LLM to draft the claim, then require cited human approval.",
+        "primary_evidence": "16_Risk_Themes_Discovered_Through_Architecture_Evaluations_2006.pdf p.37"
+      },
+      {
+        "rank": 4,
+        "risk_theme": "security and supply-chain exposure",
+        "evidence_score": 2,
+        "research_enhancement": "Use RAG to retrieve security and supply-chain exposure evidence, ask an LLM to draft the claim, then require cited human approval.",
+        "primary_evidence": "16_Risk_Themes_Discovered_Through_Architecture_Evaluations_2006.pdf p.19"
+      },
+      {
+        "rank": 5,
+        "risk_theme": "automation and tool support",
+        "evidence_score": 2,
+        "research_enhancement": "Use RAG to retrieve automation and tool support evidence, ask an LLM to draft the claim, then require cited human approval.",
+        "primary_evidence": "16_Risk_Themes_Discovered_Through_Architecture_Evaluations_2006.pdf p.18"
+      },
+      {
+        "rank": 6,
+        "risk_theme": "economic prioritization",
+        "evidence_score": 0,
+        "research_enhancement": "Use RAG to retrieve economic prioritization evidence, ask an LLM to draft the claim, then require cited human approval.",
+        "primary_evidence": "16_Risk_Themes_Discovered_Through_Architecture_Evaluations_2006.pdf p.32"
+      }
+    ],
+    "prototype_answer": "A future ATAM assistant should retrieve method-specific evidence before generating any risk theme. The strongest recurring corpus signals are scenario quality, tradeoff discovery, cost-benefit reasoning, security evidence, lifecycle integration, and tool support. The generated result should be treated as a draft for evaluator review, not an autonomous architecture decision."
+  }
+}
